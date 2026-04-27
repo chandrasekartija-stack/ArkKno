@@ -463,6 +463,15 @@ If a task fails:
 
 Create shared TypeScript domain types and ID helpers.
 
+Status: implemented on 2026-04-27 as an additive `src/domain` module.
+
+Implemented scope:
+
+- Exported target concept types for Workspace, SourceDraft, Source, Evidence, Chunk, WikiPage, Entity, Relation, Project, SourcePack, ResearchRun, ReviewItem, Job, Citation, and ModelTask.
+- Added stable domain ID prefixes and helper functions in `src/domain/ids.ts`.
+- Added focused tests for ID creation, validation, parsing, and first-phase concept prefix coverage.
+- No business behavior was wired through these types yet.
+
 Acceptance:
 
 - New `src/domain` module exports all target concepts.
@@ -547,4 +556,3 @@ Do not begin user-facing feature expansion until:
 - The first Phase 2 implementation task has a narrow scope and validation command list.
 
 This plan completes the Phase 1 architecture audit package. The next human decision should be whether to approve Phase 2 starting with `P2-T001 Shared Domain Types`.
-
